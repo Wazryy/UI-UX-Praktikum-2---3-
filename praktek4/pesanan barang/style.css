@@ -1,0 +1,154 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 40px;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+}
+
+.bungkus-navbar {
+    display: flex;
+    background: whitesmoke;
+    width: 60%;
+    height: 30px;
+    border-radius: 20px;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid;
+}
+
+.isi-navbar {
+    display: flex;
+    justify-content: space-around;
+    list-style: none;
+    width: 100%;
+}
+
+.isi-navbar p {
+    font-size: 17px;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+/* FORM CONTAINER */
+.isi-web {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    background: #fff;
+    padding: 30px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.pembungkus {
+    display: flex;
+    gap: 40px;
+    width: 100%;
+}
+
+/* KIRI (gambar) */
+.isi-web-kiri {
+    width: 40%;
+    text-align: center;
+}
+
+.preview-box {
+    width: 100%;
+    height: 250px;
+    background-color: #eaeaea;
+    border: 1px solid #999;
+    margin-bottom: 10px;
+}
+
+.upload-btn {
+    background-color: #ccc;
+    border: 1px solid #999;
+    padding: 6px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* KANAN (form) */
+.isi-web-kanan {
+    width: 60%;
+}
+
+.isi-web-kanan table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.isi-web-kanan td {
+    padding: 8px 10px;
+    vertical-align: top;
+}
+
+.isi-web-kanan p {
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+
+.isi-web-kanan input,
+.isi-web-kanan textarea,
+.isi-web-kanan select {
+    width: 100%;
+    padding: 6px;
+    border: 1px solid #999;
+    border-radius: 4px;
+}
+
+textarea {
+    resize: none;
+}
+
+label {
+    font-size: 14px;
+}
+
+/* TOMBOL BAWAH */
+.tombol-bawah {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.generate-btn {
+    background-color: #008000;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.generate-btn:hover {
+    background-color: #006600;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .pembungkus {
+        flex-direction: column;
+    }
+    .isi-web-kiri, .isi-web-kanan {
+        width: 100%;
+    }
+}

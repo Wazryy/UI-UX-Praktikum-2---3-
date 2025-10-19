@@ -1,0 +1,308 @@
+* {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background-color: #f0f0f0;
+    }
+
+    header {
+      background-color: #ddd;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 20px 30px;
+      margin-bottom: 20px;
+    }
+
+    /* Nama situs */
+    header h1 {
+      font-size: 30px;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* Menu kategori */
+    ul {
+      list-style: none;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    ul li {
+      font-size: 18px;
+    }
+
+    ul li a {
+      text-decoration: none;
+      color: blue;
+    }
+
+    ul li a:hover {
+      text-decoration: underline;
+    }
+
+    /* Bagian kanan: search dan cart */
+    .right-section {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 20px;
+    }
+
+    .right-section i {
+      font-size: 25px;
+      cursor: pointer;
+    }
+
+    .right-section a {
+      text-decoration: none;
+      color: black;
+    }
+
+    
+
+    h2 {
+      margin-bottom: 20px;
+    }
+
+    .cart-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 30px;
+    }
+
+    /* BAGIAN KIRI */
+    .cart-items {
+      flex: 2;
+      border-top: 1px solid #aaa;
+      padding-top: 10px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    thead tr {
+      text-align: left;
+      border-bottom: 1px solid #ccc;
+    }
+
+    th, td {
+      padding: 8px;
+    }
+
+    td {
+      vertical-align: middle;
+    }
+
+    .item-info {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px;
+    }
+
+    .item-img {
+      width: 70px;
+      height: 70px;
+      border: 1px solid #ccc;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 24px;
+      color: #aaa;
+    }
+
+    .item-details p {
+      margin: 0;
+    }
+
+    .price {
+      font-weight: bold;
+    }
+
+    .qty-input {
+      width: 45px;
+      padding: 3px;
+      text-align: center;
+    }
+
+    .subtotal {
+      text-align: right;
+      margin-top: 15px;
+      font-weight: bold;
+    }
+
+    /* BAGIAN KANAN */
+    .summary {
+      flex: 1;
+      border: 1px solid #ccc;
+      background-color: #eee;
+      padding: 15px;
+    }
+
+    .summary h3 {
+      margin-top: 0;
+      border-bottom: 1px solid #999;
+      padding-bottom: 5px;
+    }
+
+    .summary div {
+      display: flex;
+      justify-content: space-between;
+      margin: 10px 0;
+    }
+
+    hr {
+      margin: 15px 0;
+      border: 1px solid #999;
+    }
+
+    .summary .total {
+      font-weight: bold;
+    }
+
+    .checkout-btn {
+      width: 100%;
+      margin-top: 15px;
+      background-color: #007bff;
+      color: white;
+      padding: 10px;
+      border: none;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .checkout-btn:hover {
+      background-color: #0056cc;
+    }
+
+    .cart{
+      margin-bottom: 210px;
+    }
+
+    footer {
+      border-top: 1px solid #000;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      background-color: #fff;
+    }
+
+    /* Bagian kiri */
+    .footer-left {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .footer-left h3 {
+      margin: 0;
+      font-size: 16px;
+    }
+
+    .footer-categories {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .footer-categories a {
+      text-decoration: none;
+      color: blue;
+      font-size: 14px;
+    }
+
+    .footer-categories a:hover {
+      text-decoration: underline;
+    }
+
+    .footer-categories span {
+      color: #666;
+    }
+
+    .payment-icons img {
+      width: 40px;
+      height: auto;
+      margin-right: 5px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+
+    /* Bagian kanan */
+    .footer-right {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      font-size: 14px;
+    }
+
+    .footer-right p {
+      margin: 0 0 5px 0;
+    }
+
+    .newsletter {
+      display: flex;
+    }
+
+    .newsletter input[type="email"] {
+      padding: 6px;
+      border: 1px solid #000;
+      border-right: none;
+      outline: none;
+    }
+
+    .newsletter button {
+      padding: 6px 10px;
+      border: 1px solid #000;
+      background-color: #555;
+      color: white;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .newsletter button:hover {
+      background-color: #333;
+    }
+
+    /* Responsif */
+    @media (max-width: 768px) {
+      footer {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+      }
+
+      .footer-right {
+        align-items: flex-start;
+      }
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 768px) {
+      .cart-container {
+        flex-direction: column;
+      }
+    }
+
+    /* Responsif */
+    @media (max-width: 600px) {
+      header {
+        flex-direction: column;
+        gap: 10px;
+      }
+      ul {
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+    }

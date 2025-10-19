@@ -1,0 +1,167 @@
+/* RESET */
+body, h1, h2, h3, h4, p, ul {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+
+a {
+  text-decoration: none;
+  color: #0066cc;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #ddd;
+  margin: 15px 0;
+}
+
+/* HEADER */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #ddd;
+  padding: 15px 30px;
+  background-color: #fafafa;
+}
+
+.site-name {
+  font-weight: bold;
+  font-size: 1.2em;
+}
+
+.nav-links a {
+  margin: 0 10px;
+}
+
+.cart-info {
+  font-size: 0.9em;
+}
+
+/* MAIN LAYOUT */
+.order-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 40px 60px;
+}
+
+.order-details {
+  flex: 2;
+}
+
+.summary {
+  flex: 1;
+  border: 1px solid #ccc;
+  background-color: #f4f4f4;
+  padding: 20px;
+  border-radius: 4px;
+  height: fit-content;
+}
+
+.summary-line {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.total {
+  font-weight: bold;
+  font-size: 1.1em;
+}
+
+/* CUSTOMER INFO */
+.customer-info {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.info-block h4 {
+  margin-bottom: 5px;
+}
+
+/* DISCOUNT INPUT */
+.discount {
+  margin-top: 15px;
+}
+
+.discount-box {
+  display: flex;
+  margin-top: 5px;
+}
+
+.discount-box input {
+  flex: 1;
+  padding: 6px;
+  border: 1px solid #bbb;
+  border-radius: 3px 0 0 3px;
+}
+
+.discount-box button {
+  padding: 6px 12px;
+  background: #333;
+  color: white;
+  border: none;
+  border-radius: 0 3px 3px 0;
+  cursor: pointer;
+}
+
+/* FOOTER */
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #fafafa;
+  border-top: 1px solid #ddd;
+  padding: 25px 50px;
+  flex-wrap: wrap;
+}
+
+.footer-left {
+  font-size: 0.9em;
+}
+
+.footer-links a {
+  margin: 0 5px;
+}
+
+.newsletter {
+  display: flex;
+  margin-top: 5px;
+}
+
+.newsletter input {
+  padding: 6px;
+  border: 1px solid #ccc;
+  border-radius: 3px 0 0 3px;
+}
+
+.newsletter button {
+  padding: 6px 12px;
+  background: #333;
+  color: white;
+  border: none;
+  border-radius: 0 3px 3px 0;
+  cursor: pointer;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .order-container {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .customer-info {
+    grid-template-columns: 1fr;
+  }
+
+  .footer {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+}

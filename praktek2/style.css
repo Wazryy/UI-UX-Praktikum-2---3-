@@ -1,0 +1,288 @@
+* {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    overflow-x: hidden; /* mencegah halaman bisa digeser ke kanan */
+    font-family: Arial, sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: #333;
+}
+
+.navbar{
+    width: 100%;
+    height: 100px;
+    display: flex;
+    border-bottom: 1px solid #eee;
+    padding: 0 20px;
+}
+
+.nav-kiri{
+    width: 33%;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+}
+
+.nav-kiri img{
+    max-width: 100%;
+    width: 100px;
+    height: auto;
+}
+
+.nav-kiri h1{
+    font-size: 25px;
+    margin-left: 10px;
+}
+
+.nav-tengah{
+    width: 34%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.nav-tengah ul{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.nav-tengah ul li a{
+    font-size: 18px;
+    font-weight: bold;
+    color: #333;
+}
+
+.nav-kanan{
+    width: 33%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding-right: 20px;
+    gap: 20px;
+}
+
+.bungkus-1{
+    display: flex;
+    width: 150px;
+    height: 30px;
+    background: white;
+    border-radius: 10px;
+    align-items: center;
+    justify-content: center;
+    background: whitesmoke;
+    border: 1px solid #ddd;
+}
+
+.bungkus-1 input{
+    width: 120px;
+    outline: none;
+    border: none;
+    background: whitesmoke;
+    padding-left: 5px;
+}
+
+.sec-1{
+    padding: 10px 20px;
+    display: flex;
+    gap: 10px;
+    width: 100%;
+    height: auto;
+    background-color: #f9f9f9;
+    font-size: 14px;
+}
+
+.sec-1 a p {
+    color: #666;
+}
+
+.sec-1 a p span {
+    margin: 0 5px;
+}
+
+.product-detail {
+    display: flex;
+    padding: 30px;
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.product-images {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.main-image {
+    width: 100%;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f9f9f9;
+    height: 400px;
+}
+
+.main-image img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+.thumbnail-images {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+.thumbnail-images img {
+    width: 80px;
+    height: 80px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    cursor: pointer;
+    object-fit: cover;
+}
+
+.thumbnail-images img:hover {
+    border-color: #333;
+}
+
+.product-info {
+    flex: 1;
+    padding: 0 20px;
+}
+
+.product-info h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.price {
+    font-size: 24px;
+    font-weight: bold;
+    color: #e74c3c;
+    margin-bottom: 15px;
+}
+
+.rating {
+    display: flex;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.stars {
+    color: #f39c12;
+    margin-right: 10px;
+}
+
+.review-count {
+    color: #666;
+    font-size: 14px;
+}
+
+.variant-section {
+    margin-bottom: 30px;
+}
+
+.variant {
+    margin-bottom: 20px;
+}
+
+.variant h3 {
+    margin-bottom: 10px;
+    font-size: 16px;
+    color: #333;
+}
+
+.color-options, .size-options {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.color-option, .size-option {
+    padding: 8px 15px;
+    border: 1px solid #ddd;
+    background: white;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.color-option:hover, .size-option:hover {
+    border-color: #333;
+}
+
+.color-option.active, .size-option.active {
+    background-color: #333;
+    color: white;
+    border-color: #333;
+}
+
+.action-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.add-to-cart, .buy-now {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.add-to-cart {
+    background-color: #f8f9fa;
+    border: 1px solid #ddd;
+    color: #333;
+}
+
+.add-to-cart:hover {
+    background-color: #e9ecef;
+}
+
+.buy-now {
+    background-color: #e74c3c;
+    color: white;
+}
+
+.buy-now:hover {
+    background-color: #c0392b;
+}
+
+.product-description {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 30px;
+    border-top: 1px solid #eee;
+}
+
+.product-description h2 {
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.product-description p {
+    line-height: 1.6;
+    color: #666;
+    text-align: justify;
+}

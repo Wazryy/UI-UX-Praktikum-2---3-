@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generate Nabr Link</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div>
+        <nav class="navbar">
+            <div class="bungkus-navbar">
+                <ul class="isi-navbar">
+                    <li><a href="#"><p>Home</p></a></li>
+                    <li><p>|</p></li>
+                    <li><a href="#"><p>Generate Link</p></a></li>
+                    <li><p>|</p></li>
+                    <li><a href="#"><p>Transaction History</p></a></li>
+                    <li><p>|</p></li>
+                    <li><a href="#"><p>Policy</p></a></li>
+                    <li><p>|</p></li>
+                    <li><a href="#"><p>Logout</p></a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <form action="output.php" method="post">
+            <section class="isi-web">
+                <div class="pembungkus">
+                    <!-- Bagian kiri -->
+                    <div class="isi-web-kiri">
+                        <div class="preview-box"></div>
+                        <input type="file" class="upload-button" required>
+                    </div>
+
+                    <!-- Bagian kanan -->
+                    <div class="isi-web-kanan">
+                        <table>
+                            <tr>
+                                <td><p>Title Here</p></td>
+                                <td><input type="text" name="title" id="title" placeholder="Masukan Title" required></td>
+                            </tr>
+                            <tr>
+                                <td><p>Description</p></td>
+                                <td>
+                                    <textarea name="description" id="Description" cols="30" rows="4" placeholder="Masukan Deskripsi untuk barang" required></textarea>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><p>Account Number</p></td>
+                                <td><input type="text" name="akun" id="akun" placeholder="Masukan No akun anda" required></td>
+                            </tr>
+                            <tr>
+                                <td><p>Bank</p></td>
+                                <td>
+                                    <select name="bank" id="bank">
+                                        <option value="HSBC">HSBC</option>
+                                        <option value="BRI">BRI</option>
+                                        <option value="BCA">BCA</option>
+                                        <option value="Mandiri">Mandiri</option>
+                                        <option value="BNI">BNI</option>
+                                    </select>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><p>Account Holder</p></td>
+                                <td><input type="text" name="holder" id="holder" placeholder="Masukan akun holder" required></td>
+                            </tr>
+                            <tr>
+                                <td><p>Transaction</p></td>
+                                <td>
+                                    <input type="number" name="transaction" id="transaction" placeholder="1" required>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><p>Send to Mobile Phone</p></td>
+                                <td><input type="text" name="mobile" id="mobile" placeholder="Masukan No telp anda " required></td>
+                            </tr>
+                            <tr>
+                                <td><p>Send to Email</p></td>
+                                <td><input type="email" name="email" id="email" placeholder="masukan akun kamu" required></td>
+                            </tr>
+                        </table>
+
+                        <!-- Tombol di bawah -->
+                        <div class="tombol-bawah">
+                            <button type="submit" class="generate-btn">Generate Nabr Link</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </form>
+    </div>
+</body>
+</html>
